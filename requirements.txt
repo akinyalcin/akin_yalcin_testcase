@@ -1,0 +1,6 @@
+=== TEST ENVIRONMENT INFO ===
+OS: Windows 11 (10.0.22631)
+Python: 3.13.1
+Selenium: 4.35.0
+Browser: Chrome 139.0.7258.154
+Driver: ChromeDriver 139.0.7258.154
